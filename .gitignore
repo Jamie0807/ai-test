@@ -1,0 +1,27 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and local runtime state
+*.log
+.DS_Store
+
+# Dependencies and build outputs
+node_modules/
+dist/
+build/
+coverage/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# Agent-local sensitive state
+.agents/**/.env
+.agents/**/.env.*
+.agents/**/auth*
+.agents/**/token*
+.agents/**/credentials*
